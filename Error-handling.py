@@ -1,0 +1,5 @@
+# Seen some red errors messages before and they crashed the program.
+# With..try..&..except..means, "try this code, if it fails, do this instead".
+episodes = int(input("Most comedy movies have over 20 episodes."))
+print("Some seasons have more episodes", episodes + 1)
+print("even much  more episodes", episodes + 2)
