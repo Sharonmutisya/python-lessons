@@ -9,7 +9,10 @@ print("Have watched", show, "episodes.")
 tvs = ["Mobland", "Expendables", "Blacklist", "SafeHouse"]
 pick = random.choice(tvs)
 print("what to binge-watch next:", pick)
-# More random tools
+# More random tools.
+#..random.shuffle(tvs)..mixes up thelist in place, so theoriginal order is lost.
+#..random.sample(tvs,3)..picks 3 different items without repeats, it gives back a new list, and leaves ideas alone.
+#..random.random()..gives a decimal number beteen 0 and 1.
 import random
 tvs = ["Mobland","Expendables", "Blacklist","Safe House","Money Heist", "Breaking Bad"]
 random.shuffle(tvs)
