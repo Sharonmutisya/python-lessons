@@ -8,7 +8,7 @@ print("Round down 6.7:", math.floor(6.7))
 Radius = 7
 area = math.pi * Radius ** 2
 print(f"If a Ball's radius is {Radius}, then it's area is {area:.2f}")
-# The datetime module(dates and times)provides classes for manipulating dates and times.
+# The datetime modules[dates and times].
 #{now.strftime("%A, %d %B %Y")} turns it to text with chosen format,..%..are placeholders,
 #..%A..day name[Friday],..%d..day number[4th],..%B..month[December],..%Y..Year[2026].
 #..%H:%M:%S..Hour, Minutes,Seconds[12:51:13]
@@ -18,3 +18,13 @@ print("The exact date and time:", now)
 print("This is Perfect for timestamp:", now.strftime("%A, %d %B %Y"))
 print("The Time is:", now.strftime("%H:%M:%S"))
 print("The Year is:", now.year)
+# Let's make my own Module.
+# Any .py file can be imported by another file.
+def greet(name):
+    return f"Bonjour {name}!"
+def add(a, b):
+    return a + b
+# VS
+import helpers
+print(helpers.greet("Emily"))
+print(helpers.add(5, 3))
