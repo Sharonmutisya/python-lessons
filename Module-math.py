@@ -25,6 +25,7 @@ def greet(name):
 def add(a, b):
     return a + b
 # VS
-import helpers
-print(helpers.greet("Emily"))
-print(helpers.add(5, 3))
+import name
+print(name.greet("Emily"))
+print(name.add(5, 3))
+# The VS didn't  work❗❗❗📵📵📵🔞❌❌❌📛🛑🛑🛑
